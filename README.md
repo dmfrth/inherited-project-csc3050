@@ -17,7 +17,7 @@ Project Documentation: HANDOFF_SUMMARY.md explains the project and its current s
 Getting Started from a Fresh Clone: Install Git and Node.js with npm, then clone the repository and enter its folder:
 
 ```sh
-git clone https://github.com/risecelestial/blue-alliance-robotics-history.git
+git clone https://github.com/dmfrth/inherited-project-csc3050.git
 cd blue-alliance-robotics-history
 ```
 
